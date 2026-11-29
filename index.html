@@ -1,11 +1,9 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>MedSurgical</title>
 
     <link rel="stylesheet" href="css/reset.css">
@@ -14,52 +12,51 @@
 
 <body>
 
-    <header>
+    <nav class="navbar" aria-label="Menu principal">
+        <a class="marca" href="#inicio">MedSurgical</a>
+
+        <button type="button" class="menu-toggle"
+            aria-expanded="false" aria-controls="menu-principal">
+            Menu ☰
+        </button>
+
+        <ul id="menu-principal" class="menu">
+            <li><a href="#inicio">Início</a></li>
+
+            <li class="dropdown">
+                <button type="button" class="dropdown-toggle"
+                    aria-expanded="false" aria-controls="submenu-categorias">
+                    Categorias
+                </button>
+
+                <ul id="submenu-categorias" class="submenu" hidden>
+                    <li><a href="#categorias">Principais categorias</a></li>
+                    <li><a href="#grafico">Gráfico de produtos</a></li>
+                </ul>
+            </li>
+
+            <li><a href="#produtos">Produtos</a></li>
+            <li><a href="#avaliacao">Avaliação</a></li>
+        </ul>
+    </nav>
+
+    <header id="inicio">
         <h1>Catálogo de Produtos</h1>
 
-        <p>
-            Encontre equipamentos médicos e acessórios para diferentes necessidades.
-        </p>
-        <svg
-            viewBox="0 0 100 100"
-            width="80"
-            height="80"
-            role="img"
-            aria-labelledby="titulo-logo"
-        >
+        <p>Encontre equipamentos médicos e acessórios para diferentes necessidades.</p>
+
+        <svg viewBox="0 0 100 100" width="80" height="80"
+            role="img" aria-labelledby="titulo-logo">
             <title id="titulo-logo">Logotipo da MedSurgical</title>
-
-            <circle
-                cx="50"
-                cy="50"
-                r="43"
-                fill="#1677A8"
-            />
-
-            <rect
-                x="42"
-                y="20"
-                width="16"
-                height="60"
-                rx="3"
-                fill="#FFFFFF"
-            />
-
-            <rect
-                x="20"
-                y="42"
-                width="60"
-                height="16"
-                rx="3"
-                fill="#FFFFFF"
-            />
+            <circle cx="50" cy="50" r="43" fill="#1677A8"/>
+            <rect x="42" y="20" width="16" height="60" rx="3" fill="#FFFFFF"/>
+            <rect x="20" y="42" width="60" height="16" rx="3" fill="#FFFFFF"/>
         </svg>
-
     </header>
 
     <main>
 
-        <section>
+        <section id="categorias">
             <h2>Principais categorias</h2>
 
             <ul>
@@ -69,7 +66,7 @@
             </ul>
         </section>
 
-        <section>
+        <section id="grafico">
             <h2>Gráfico de categorias de produtos</h2>
 
             <p>
@@ -85,7 +82,7 @@
             </canvas>
         </section>
 
-        <section>
+        <section id="produtos">
             <h2>Produtos em destaque</h2>
 
             <table>
@@ -101,7 +98,6 @@
                         <td>Bisturi</td>
                         <td>R$ 3.500,00</td>
                     </tr>
-
                     <tr>
                         <td>Scalpel</td>
                         <td>R$ 2.800,00</td>
@@ -109,17 +105,12 @@
                 </tbody>
             </table>
 
-            <img
-                src="assets/images/medcirurgical.jpg"
-                alt="Equipamentos médicos de cirurgia"
-            >
+            <img src="assets/images/medcirurgical.jpg"
+                alt="Equipamentos médicos de cirurgia">
 
             <p>
-                <a
-                    href="https://www.bisturi.com.br/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
+                <a href="https://www.bisturi.com.br/" target="_blank"
+                    rel="noopener noreferrer">
                     Conheça mais sobre bisturis
                 </a>
             </p>
@@ -133,78 +124,44 @@
                 médicos e cirúrgicos da MedSurgical.
             </p>
 
-            <video
-                controls
-                preload="none"
-                poster="assets/images/video-poster.jpg"
-                width="600"
-            >
+            <video controls preload="none"
+                poster="assets/images/video-poster.jpg" width="600">
 
-                <source
-                    src="assets/videos/demonstracao.webm"
-                    type="video/webm"
-                >
+                <source src="assets/videos/demonstracao.webm" type="video/webm">
+                <source src="assets/videos/demonstracao.mp4" type="video/mp4">
 
-                <source
-                    src="assets/videos/demonstracao.mp4"
-                    type="video/mp4"
-                >
-
-                <track
-                    src="assets/videos/legendas.vtt"
-                    kind="captions"
-                    srclang="pt-BR"
-                    label="Português"
-                    default
-                >
+                <track src="assets/videos/legendas.vtt" kind="captions"
+                    srclang="pt-BR" label="Português" default>
 
                 Seu navegador não suporta a reprodução de vídeos.
-
             </video>
         </section>
 
-        <section>
+        <section id="avaliacao">
             <h2>Avalie um produto</h2>
 
             <form>
-
                 <fieldset>
                     <legend>Informações da avaliação</legend>
 
                     <p>
                         <label for="nome">Nome:</label>
-                        <input
-                            type="text"
-                            id="nome"
-                            name="nome"
-                            required
-                        >
+                        <input type="text" id="nome" name="nome" required>
                     </p>
 
                     <p>
                         <label for="email">E-mail:</label>
-                        <input
-                            type="email"
-                            id="email"
-                            name="email"
-                            required
-                        >
+                        <input type="email" id="email" name="email" required>
                     </p>
 
                     <p>
                         <label for="telefone">Telefone:</label>
-                        <input
-                            type="tel"
-                            id="telefone"
-                            name="telefone"
-                            pattern="[0-9]{10,11}"
-                            placeholder="82999999999"
-                        >
+                        <input type="tel" id="telefone" name="telefone"
+                            pattern="[0-9]{10,11}" placeholder="82999999999">
                     </p>
 
                     <p>
                         <label for="produto">Produto:</label>
-
                         <select id="produto" name="produto" required>
                             <option value="">Selecione um produto</option>
                             <option value="bisturi">Bisturi</option>
@@ -216,31 +173,18 @@
 
                     <p>
                         <label for="nota">Nota do produto (1 a 5):</label>
-                        <input
-                            type="number"
-                            id="nota"
-                            name="nota"
-                            min="1"
-                            max="5"
-                            step="1"
-                            required
-                        >
+                        <input type="number" id="nota" name="nota"
+                            min="1" max="5" step="1" required>
                     </p>
 
                     <p>
                         <label for="comentario">Comentário:</label>
-                        <textarea
-                            id="comentario"
-                            name="comentario"
-                            rows="5"
-                            cols="40"
-                        ></textarea>
+                        <textarea id="comentario" name="comentario"
+                            rows="5" cols="40"></textarea>
                     </p>
-
                 </fieldset>
 
                 <button type="submit">Enviar avaliação</button>
-
             </form>
         </section>
 
@@ -251,7 +195,7 @@
     </footer>
 
     <script src="js/graficos.js" defer></script>
+    <script src="js/navbar.js" defer></script>
 
 </body>
-
 </html>
