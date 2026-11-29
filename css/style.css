@@ -89,7 +89,6 @@ main section:first-child li {
     text-align: center;
 }
 
-/* Responsividade */
 @media (max-width: 768px) {
     header {
         flex-direction: column;
@@ -98,5 +97,67 @@ main section:first-child li {
 
     main section:first-child ul {
         grid-template-columns: 1fr;
+    }
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 1rem;
+    background-color: #1677a8;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.menu-toggle,
+.dropdown-toggle {
+    padding: 0.5rem;
+    border: none;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+}
+
+.submenu {
+    list-style: none;
+    background-color: #1677a8;
+    padding: 0.5rem;
+}
+
+.submenu[hidden] {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .menu.aberto {
+        display: flex;
     }
 }
