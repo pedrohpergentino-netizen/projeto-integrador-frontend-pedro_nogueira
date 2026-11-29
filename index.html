@@ -85,25 +85,20 @@
         <section id="produtos">
             <h2>Produtos em destaque</h2>
 
-            <table>
-                <thead>
-                    <tr>
-                        <th>Produto</th>
-                        <th>Preço</th>
-                    </tr>
-                </thead>
+        <div class="filtros-produtos">
+            <label for="busca-produtos">Pesquisar produto:</label>
+            <input type="text" id="busca-produtos" placeholder="Digite o nome do produto">
 
-                <tbody>
-                    <tr>
-                        <td>Bisturi</td>
-                        <td>R$ 3.500,00</td>
-                    </tr>
-                    <tr>
-                        <td>Scalpel</td>
-                        <td>R$ 2.800,00</td>
-                    </tr>
-                </tbody>
-            </table>
+            <label for="filtro-categoria">Filtrar por categoria:</label>
+            <select id="filtro-categoria">
+                <option value="Todas">Todas as categorias</option>
+                <option value="Diagnóstico">Diagnóstico</option>
+                <option value="Tratamento">Tratamento</option>
+                <option value="Acessórios">Acessórios</option>
+            </select>
+        </div>
+
+<ul id="lista-produtos"></ul>
 
             <img src="assets/images/medcirurgical.jpg"
                 alt="Equipamentos médicos de cirurgia">
@@ -197,9 +192,7 @@
         <p>&copy; 2026 MedSurgical - Catálogo de Produtos Médicos</p>
     </footer>
 
-    <script src="js/graficos.js" defer></script>
-    <script src="js/navbar.js" defer></script>
-    <script src="js/logica.js" defer></script>
+    <script src="js/script.js" defer></script>
 
 </body>
 </html>
