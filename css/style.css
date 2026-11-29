@@ -65,3 +65,38 @@ footer {
     background-color: #e5f2f8;
     border-radius: 10px;
 }
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+main section:first-child ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+}
+
+main section:first-child li {
+    padding: 1rem;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    main section:first-child ul {
+        grid-template-columns: 1fr;
+    }
+}
